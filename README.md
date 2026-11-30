@@ -1,8 +1,8 @@
 
-# ⚡ VoltGuard – AI-Based Electricity Theft Detection
+# ⚡ CURRENTIQ – AI-Based Electricity Theft Detection
 
 ## Project Overview
-VoltGuard is a machine learning project that analyzes electricity consumption patterns and predicts dataset classes using a Random Forest model.
+CURRENTIQ is a machine learning project that analyzes electricity consumption patterns and predicts dataset classes using a Random Forest model.
 
 It provides an interactive dashboard built using Streamlit and Plotly.
 
